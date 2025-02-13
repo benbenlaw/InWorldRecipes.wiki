@@ -2,7 +2,8 @@
 
 Right cliclking with an item converts a block in world
 
-```js{
+```js
+{
   "type": "inworldrecipes:right_click_on_block_transforms_block",
   "held_item":
     {
