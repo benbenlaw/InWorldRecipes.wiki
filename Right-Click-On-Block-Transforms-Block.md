@@ -1,6 +1,6 @@
 **Right Click On Block Transforms Block**
 
-Right cliclking with an item converts a block in world
+Right clicking with an item converts a block in world. Example JSON below shows right clicking a stone block with a stone sword to create gravel.
 
 ```js
 {
