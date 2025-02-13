@@ -1,3 +1,6 @@
+**Right Click On Block Transforms Item**
+
+Right clicking with an item converts the used item. Example JSON below shows right clicking a stone block with a diamond pickaxe to spawn 64 cobblestone in the world. Additional customization fields shown below.
 
 ```js
 {
