@@ -1,6 +1,6 @@
 **Right Click On Entity Transforms Item**
 
-Right clicking on an entiy transforms held item. Example JSON below shows right clicking a Ender Dragon with 12 white wool to create a Water Bottles. Additional customization fields shown below.
+Right clicking on an entiy transforms held item. Example JSON below shows right clicking a Ender Dragon with 12 white wool to create a Water Bottle and other items. Additional customization fields shown below.
 
 ```js
 {
@@ -16,16 +16,32 @@ Right clicking on an entiy transforms held item. Example JSON below shows right 
   "consume_held_item": true,
   "destroy_entity": true,
   "pop_item": true,
-  "result":
+  "results": [
     {
-    "id": "minecraft:potion",
-    "components": {
-      "minecraft:potion_contents": {
-        "potion": "minecraft:water"
+      "item": {
+        "count": 2,
+        "id": "minecraft:acacia_log"
       }
     },
-      "count": 1
+    {
+      "chance": 0.2,
+      "item": {
+        "count": 1,
+        "id": "minecraft:acacia_sapling"
+      }
+    },
+    {
+      "chance": 0.1,
+      "item": {
+        "count": 1,
+            "id": "minecraft:potion",
+            "components": {
+            "minecraft:potion_contents": {
+            "potion": "minecraft:water"
+          }
+        },
+      }
     }
-
+  ]
 }
 ```
