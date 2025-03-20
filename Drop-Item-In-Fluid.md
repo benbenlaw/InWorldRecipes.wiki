@@ -1,6 +1,6 @@
 **Drop Item In Fluid**
 
-Dropping an item into a fluid converts in into a different one. Example below shows a Diamond dropped into water to create a Emerald. Additional customization fields shown below.
+Dropping an item into a fluid converts in into a different one. Example below shows a Diamond dropped into water to create various drops. Additional customization fields shown below.
 
 ```js
 {
@@ -12,11 +12,28 @@ Dropping an item into a fluid converts in into a different one. Example below sh
   ,
   "fluid": "minecraft:water",
   "consume_fluid": true,
-  "result":
+  "results": [
     {
-      "id": "minecraft:emerald",
-      "count": 1
+      "item": {
+        "count": 2,
+        "id": "minecraft:acacia_log"
+      }
+    },
+    {
+      "chance": 0.2,
+      "item": {
+        "count": 1,
+        "id": "minecraft:acacia_sapling"
+      }
+    },
+    {
+      "chance": 0.1,
+      "item": {
+        "count": 1,
+        "id": "minecraft:stick"
+      }
     }
+  ]
 
 }
 ```
