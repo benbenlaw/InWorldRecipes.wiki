@@ -1,6 +1,7 @@
 **Drop Item In Fluid Converts Fluid**
 
-Drop an item into a fluid source to covert it into a different one. Example below shoulds a Gold Ingot dropped into Water to create Lava
+Drop an item into a fluid source to covert it into a different one. Example below shoulds a Gold Ingot dropped into Water to create Lava. Destory items destroys the items
+
 
 ```js
 {
