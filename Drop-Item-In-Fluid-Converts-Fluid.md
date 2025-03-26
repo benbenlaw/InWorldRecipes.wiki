@@ -12,5 +12,6 @@ Drop an item into a fluid source to covert it into a different one. Example belo
   ,
   "fluid": "minecraft:water",
   "new_fluid": "minecraft:lava"
+  "destroy_items": true
 }
 ```
