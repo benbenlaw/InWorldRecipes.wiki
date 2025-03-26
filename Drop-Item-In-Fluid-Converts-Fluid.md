@@ -8,7 +8,8 @@ Drop an item into a fluid source to covert it into a different one. Example belo
   "type": "inworldrecipes:drop_item_in_fluid_converts_fluid",
   "dropped_item":
     {
-      "item": "minecraft:gold_ingot"
+      "item": "minecraft:gold_ingot",
+      "count": 9
     }
   ,
   "fluid": "minecraft:water",
