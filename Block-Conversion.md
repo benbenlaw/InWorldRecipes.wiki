@@ -1,6 +1,8 @@
 "inworldrecipes:block_conversion"
 This allows a block to be converted into another block in world after a certain amount of time
 Example below;
+
+```
 {
   "type": "inworldrecipes:block_conversion",
   "block_to_convert": "minecraft:emerald_block",
@@ -9,6 +11,7 @@ Example below;
   "requires_sunlight": false,
   "duration": 100
 }
+```
 
 block_to_convert is required (block placed to be converted)
 converted_block is required (block to be placed after conversion)
