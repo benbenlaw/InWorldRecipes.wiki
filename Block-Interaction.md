@@ -16,7 +16,9 @@ This is a more advanced version of the rightclickonblocktransformitems/block rec
 "results" these are chance based results as shown below
 
 "damage_held_item": boolean if item is damaged
+
 "consume_held_item": boolean if item is consumed
+
 "pop_items": boolean if true result drops in world if false go into player invenotry
 
 More advanced block states can be found below
