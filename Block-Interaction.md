@@ -1,5 +1,21 @@
 This is a more advanced version of the rightclickonblocktransformitems/block recipes it is encouraged to use this version going forward
 
+"click_type": uses "right" or "left" to choose what interaction you want 
+
+"target_block_state" is the block state of the block a simple block like stone would look like this;
+```js
+  "target_block_state": {
+    "Name": "minecraft:stone"
+  }
+```
+
+"held_item" is a sized ingredient meaning you can use a tag or item stack
+
+"output_block_state" is the block that will replace the target block in world, this is optional leaving is empty will not remove the block, setting this to air will destory the block with no drops
+
+"results" these are chance based results 
+
+More advanced block states can be found below
 Example;
 
 ```js
@@ -29,6 +45,7 @@ Example;
       }
     },
     {
+      "chance": 0.2,
       "item": {
         "count": 2,
         "id": "minecraft:diamond"
@@ -41,4 +58,3 @@ Example;
 }
 ```
 
-"click_type": uses "right" or "left" to choose what interaction you want 
