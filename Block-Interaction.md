@@ -1,4 +1,7 @@
 This is a more advanced version of the rightclickonblocktransformitems/block recipes it is encouraged to use this version going forward
+
+Example;
+
 ```js
 {
   "type": "inworldrecipes:block_interaction",
@@ -35,4 +38,4 @@ This is a more advanced version of the rightclickonblocktransformitems/block rec
   "damage_held_item": true,
   "consume_held_item": false,
   "pop_items": false
-}```
+}
