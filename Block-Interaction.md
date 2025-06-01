@@ -39,3 +39,6 @@ Example;
   "consume_held_item": false,
   "pop_items": false
 }
+```
+
+"click_type": uses "right" or "left" to choose what interaction you want 
