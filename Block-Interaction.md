@@ -13,7 +13,11 @@ This is a more advanced version of the rightclickonblocktransformitems/block rec
 
 "output_block_state" is the block that will replace the target block in world, this is optional leaving is empty will not remove the block, setting this to air will destory the block with no drops
 
-"results" these are chance based results 
+"results" these are chance based results as shown below
+
+"damage_held_item": boolean if item is damaged
+"consume_held_item": boolean if item is consumed
+"pop_items": boolean if true result drops in world if false go into player invenotry
 
 More advanced block states can be found below
 Example;
