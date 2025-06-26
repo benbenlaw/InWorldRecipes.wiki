@@ -1,15 +1,22 @@
 **Drop Item In Fluid**
 
-Dropping an item into a fluid converts in into a different one. Example below shows a Diamond dropped into water to create various drops. Additional customization fields shown below.
+Dropping an item into a fluid converts in into a different one. Example below shows a Diamond dropped into water to create various drops. Additional customization fields shown below. Fluid can be set to "minecraft:air" to have items converted in world 
 
 ```js
 {
   "type": "inworldrecipes:drop_item_in_fluid",
-  "dropped_item":
+  "dropped_items": [
     {
-      "item": "minecraft:diamond"
+        "count": 1,
+        "item": "minecraft:emerald"
+
+    },
+    {
+        "count": 1,
+        "item": "minecraft:diamond"
     }
-  ,
+  ],
+
   "fluid": "minecraft:water",
   "consume_fluid": true,
   "results": [
