@@ -8,6 +8,10 @@ This is a more advanced version of the rightclickonblocktransformitems/block rec
     "Name": "minecraft:stone"
   }
 ```
+"target_block_state" can also be a tag 
+```js  
+"target_block_state": "#minecraft:leaves",
+```
 
 "held_item" is a sized ingredient meaning you can use a tag or item stack
 
